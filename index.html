@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="0xCYB3R_W0LF6T9 - AI powered image background remover"
+    >
+
+    <meta
+        name="theme-color"
+        content="#050308"
+    >
+
+    <title>0xCYB3R_W0LF6T9 | AI BG Remover</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+    <!-- ==================================================
+         BACKGROUND EFFECTS
+    ================================================== -->
+
+    <div class="background-grid"></div>
+
+    <div class="glow glow-one"></div>
+    <div class="glow glow-two"></div>
+    <div class="glow glow-three"></div>
+
+
+    <!-- ==================================================
+         HEADER
+    ================================================== -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <a
+                href="#top"
+                class="logo"
+                aria-label="0xCYB3R_W0LF6T9 Home"
+            >
+                0x<span>CYB3Rw0LF</span>
+            </a>
+
+
+            <button
+                class="nav-button"
+                type="button"
+                onclick="openFilePicker()"
+            >
+                <span>Upload Image</span>
+                <span class="button-arrow">→</span>
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ==================================================
+         MAIN
+    ================================================== -->
+
+    <main id="top">
+
+
+        <!-- ==================================================
+             HERO
+        ================================================== -->
+
+        <section class="hero">
+
+            <div class="badge">
+
+                <span class="status-dot"></span>
+
+                <span>
+                    AI BACKGROUND REMOVAL
+                </span>
+
+                <span class="badge-cyan">
+                    ONLINE
+                </span>
+
+            </div>
+
+
+            <h1>
+
+                Remove Backgrounds.
+
+                <br>
+
+                <span>
+                    Unleash Your Images.
+                </span>
+
+            </h1>
+
+
+            <p>
+
+                Upload a single image or an entire batch.
+                Let <strong>0xCYB3R_W0LF6T9</strong> handle the rest.
+
+            </p>
+
+
+            <div class="hero-terminal">
+
+                <span class="terminal-green">
+                    SYSTEM
+                </span>
+
+                <span class="terminal-separator">
+                    //
+                </span>
+
+                <span>
+                    READY FOR IMAGE INPUT
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================================================
+             UPLOAD
+        ================================================== -->
+
+        <section class="upload-section">
+
+            <div
+                class="upload-box"
+                id="uploadBox"
+            >
+
+                <div class="corner corner-tl"></div>
+                <div class="corner corner-tr"></div>
+                <div class="corner corner-bl"></div>
+                <div class="corner corner-br"></div>
+
+
+                <div class="upload-icon">
+
+                    <div class="upload-ring"></div>
+
+                    <div class="upload-arrow">
+                        ↑
+                    </div>
+
+                </div>
+
+
+                <h2>
+                    Drop your images here
+                </h2>
+
+
+                <p>
+                    Drag & drop your files or browse your device
+                </p>
+
+
+                <button
+                    class="browse-button"
+                    type="button"
+                    onclick="openFilePicker()"
+                >
+
+                    <span class="button-icon">+</span>
+
+                    Choose Images
+
+                </button>
+
+
+                <div class="formats">
+
+                    PNG • JPG • JPEG • WEBP
+
+                    <br>
+
+                    Single or Batch Upload
+
+                </div>
+
+
+                <input
+                    type="file"
+                    id="fileInput"
+                    accept="image/png,image/jpeg,image/webp"
+                    multiple
+                >
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================================================
+             RESULTS
+        ================================================== -->
+
+        <section
+            class="results-section"
+            id="resultsSection"
+        >
+
+            <div class="results-header">
+
+                <div>
+
+                    <span class="section-label">
+                        OUTPUT
+                    </span>
+
+                    <h2>
+                        Your Images
+                    </h2>
+
+                </div>
+
+
+                <button
+                    class="clear-button"
+                    type="button"
+                    onclick="clearImages()"
+                >
+                    Clear All
+                </button>
+
+            </div>
+
+
+            <div
+                class="image-grid"
+                id="imageGrid"
+            ></div>
+
+
+            <button
+                class="download-all"
+                type="button"
+                onclick="downloadAll()"
+            >
+                ↓ &nbsp; Download All
+            </button>
+
+        </section>
+
+
+        <!-- ==================================================
+             FEATURES
+        ================================================== -->
+
+        <section class="features">
+
+            <div class="features-container">
+
+
+                <div class="features-title">
+
+                    <span class="section-label">
+                        SYSTEM FEATURES
+                    </span>
+
+                    <h2>
+                        Built for Creators.
+                    </h2>
+
+                    <p>
+                        Fast, clean and powerful image processing.
+                    </p>
+
+                </div>
+
+
+                <div class="feature-grid">
+
+
+                    <div class="feature">
+
+                        <div class="feature-icon">
+                            ⚡
+                        </div>
+
+                        <h3>
+                            Lightning Fast
+                        </h3>
+
+                        <p>
+                            Process your images quickly with
+                            our optimized background-removal
+                            workflow.
+                        </p>
+
+                    </div>
+
+
+                    <div class="feature">
+
+                        <div class="feature-icon">
+                            ◈
+                        </div>
+
+                        <h3>
+                            Batch Processing
+                        </h3>
+
+                        <p>
+                            Upload multiple images at once
+                            and process your entire collection.
+                        </p>
+
+                    </div>
+
+
+                    <div class="feature">
+
+                        <div class="feature-icon cyan-feature">
+                            ◉
+                        </div>
+
+                        <h3>
+                            Transparent Output
+                        </h3>
+
+                        <p>
+                            Get clean transparent PNG files
+                            ready for your next project.
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================================================
+             DEVELOPER
+        ================================================== -->
+
+        <section
+            class="developer-section"
+            id="developer"
+        >
+
+            <div class="developer-container">
+
+
+                <div class="developer-heading">
+
+                    <span class="section-label cyan-label">
+                        SYSTEM DEVELOPER
+                    </span>
+
+                    <h2>
+                        Developed By
+                        <span>0xCYB3R_W0LF6T9</span>
+                    </h2>
+
+                    <p>
+                        Building digital experiences with code,
+                        creativity and a little neon.
+                    </p>
+
+                </div>
+
+
+                <div class="developer-card">
+
+
+                    <!-- Floating decorative particles -->
+
+                    <span class="dev-particle particle-one">
+                        +
+                    </span>
+
+                    <span class="dev-particle particle-two">
+                        0
+                    </span>
+
+                    <span class="dev-particle particle-three">
+                        /
+                    </span>
+
+                    <span class="dev-particle particle-four">
+                        ◈
+                    </span>
+
+
+                    <!-- Developer Avatar -->
+
+                    <div class="developer-avatar">
+
+                        <div class="avatar-glow"></div>
+
+                        <div class="avatar-inner">
+
+                            <span>
+                                0x
+                            </span>
+
+                            <strong>
+                                CW
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="developer-info">
+
+                        <div class="dev-status">
+
+                            <span></span>
+
+                            AVAILABLE FOR DIGITAL PROJECTS
+
+                        </div>
+
+
+                        <h3>
+                            0xCYB3R_W0LF6T9
+                        </h3>
+
+
+                        <p class="developer-role">
+                            Developer • Cyber Enthusiast • Creator
+                        </p>
+
+
+                        <p class="developer-description">
+                            Designing and developing modern,
+                            high-performance digital experiences
+                            with a cyber-inspired aesthetic.
+                        </p>
+
+
+                        <!-- SOCIAL LINKS -->
+
+                        <div class="social-links">
+
+
+                            <a
+                                class="social-link github"
+                                href="https://www.github.com/0xCYB3R_W0LF6T96t9"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="GitHub"
+                            >
+
+                                <span class="social-icon">
+                                    GH
+                                </span>
+
+                                <span class="social-text">
+
+                                    <small>
+                                        SOURCE
+                                    </small>
+
+                                    GitHub
+
+                                </span>
+
+                                <span class="social-arrow">
+                                    ↗
+                                </span>
+
+                            </a>
+
+
+                            <a
+                                class="social-link facebook"
+                                href="https://www.facebook.com/CYB3RW0LF.6T9/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="Facebook"
+                            >
+
+                                <span class="social-icon">
+                                    f
+                                </span>
+
+                                <span class="social-text">
+
+                                    <small>
+                                        CONNECT
+                                    </small>
+
+                                    Facebook
+
+                                </span>
+
+                                <span class="social-arrow">
+                                    ↗
+                                </span>
+
+                            </a>
+
+
+                            <a
+                                class="social-link instagram"
+                                href="https://www.instagram.com/tahmid_tazowar007"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="Instagram"
+                            >
+
+                                <span class="social-icon">
+                                    ◎
+                                </span>
+
+                                <span class="social-text">
+
+                                    <small>
+                                        FOLLOW
+                                    </small>
+
+                                    Instagram
+
+                                </span>
+
+                                <span class="social-arrow">
+                                    ↗
+                                </span>
+
+                            </a>
+
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CONTACT CTA -->
+
+                <div class="developer-cta">
+
+                    <div class="cta-line"></div>
+
+                    <p>
+                        <span class="cyan-text">
+                            Need something built?
+                        </span>
+
+                        Let's create something
+                        <strong>different.</strong>
+                    </p>
+
+                    <div class="cta-line"></div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- ==================================================
+         FOOTER
+    ================================================== -->
+
+    <footer>
+
+        <div class="footer-logo">
+            0x<span>CYB3Rw0LF</span>
+        </div>
+
+
+        <p>
+            AI-powered image background removal.
+        </p>
+
+
+        <div class="footer-links">
+
+            <a href="#top">
+                Home
+            </a>
+
+            <span>•</span>
+
+            <a href="#developer">
+                Developer
+            </a>
+
+        </div>
+
+
+        <div class="footer-line"></div>
+
+
+        <small>
+            © 2026 0xCYB3R_W0LF6T9. All rights reserved.
+        </small>
+
+    </footer>
+
+
+    <!-- ==================================================
+         JAVASCRIPT
+    ================================================== -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
